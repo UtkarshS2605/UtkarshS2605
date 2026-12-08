@@ -5,7 +5,7 @@ AI & Machine Learning Enthusiast  <br>Python | Machine Learning | Deep Learning 
 ## 🌐 Connect with Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/utkarsh-sawant" target="_blank">
+  <a href="https://www.linkedin.com/in/sawant-utkarsh/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Utkarsh%20Sawant-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;
